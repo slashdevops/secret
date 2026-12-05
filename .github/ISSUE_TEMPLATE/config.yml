@@ -1,0 +1,6 @@
+---
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 Report a vulnerability
+    url: https://github.com/slashdevops/secret/security/advisories/new
+    about: A way to make the library let a credential through is a vulnerability. Report it privately here, never in a public issue.
